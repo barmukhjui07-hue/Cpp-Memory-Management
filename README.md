@@ -11,3 +11,8 @@ Demonstrating heap allocation, dereferencing pointers, and safe memory deallocat
 2. *Pointer Dereferencing:* Modifying and accessing values stored at dynamic memory addresses using `*`.
 3. *Memory Deallocation:* Freeing allocated heap memory using `delete`.
 4. *Safety Measures:* Setting pointers to `nullptr` after deletion to prevent dangling pointer bugs.
+
+~~ 🛠️ How to Compile and Run:
+```bash
+g++ Project5C++.cpp -o Project5C++
+./Project5C++
