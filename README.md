@@ -1,5 +1,9 @@
 ~~ Project 5: Dynamic Memory Management in C++: 
 Demonstrating heap allocation, dereferencing pointers, and safe memory deallocation.
 
+~~ 💡 Key Takeaways:
+- Allocated dynamic integer on the heap using `new`.
+- Safely released heap memory using `delete` to prevent memory leaks.
+- Reset pointer to `nullptr` to prevent dangling pointer access.
 
   
